@@ -1,0 +1,8 @@
+{
+  "name": "@bravo68web/raycast-extensions",
+  "version": "0.0.0",
+  "scripts": {
+    "lolisafe": "pnpm --filter lolisafe-screenshot-uploader"
+  },
+  "packageManager": "pnpm@10.30.1"
+}

@@ -1,0 +1,1 @@
+# lolisafe screenshot uploader
